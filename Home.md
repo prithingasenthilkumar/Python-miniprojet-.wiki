@@ -1,0 +1,3 @@
+  Welcome to the Python-miniprojet
+
+more to come soon.....
